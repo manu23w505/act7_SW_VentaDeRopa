@@ -1,0 +1,154 @@
+nav{
+    background-color: rgb(228, 202, 182);
+    font-family: "Gravitas One", serif;
+}
+
+.boton{
+    background-color: rosybrown;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.logo{
+    height: 45px;
+    width: auto;
+}
+
+.nav2 .nav-item{
+    margin-left: 50px;
+}
+
+.inicio{
+    height: 100vh;
+    background-image: url('../images/mujer elegante modelando.png');
+    background-size: cover;
+    max-width: auto;
+    max-height: 420px;
+}
+.inicio-titulo{
+    color: black;
+    margin-top: 8%;
+    margin-left: 10%;
+    font-family: "Gravitas One", serif;
+}
+.inicio-titulo h1{
+    font-size: 60px;
+    font-weight: bold;
+}
+.inicio-titulo p{
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: -10px;
+}
+
+
+.tipos{
+    width: 100%;
+}
+.col{
+    margin-bottom: 20px;
+    min-height: 100%;
+    justify-content: center;
+}
+.bi{
+    background-color: rgb(213, 173, 146);
+    width: 80px;
+    height: 80px;
+    display: inline-block;
+    line-height: 80px;
+    border-radius: 50%;
+}
+
+.img {
+  width: 200px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.carousel-item img {
+  height: 600px;
+  object-fit: contain;
+  background-color:  rgb(213, 173, 146);
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-left: 20px
+}
+
+.card-text{
+    font-size: 18px;
+    margin-bottom: 10px;;
+}
+
+.container-card{
+    background-color: rgb(213, 173, 146);
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.ofertasespeciales {
+  background-color: rgb(235, 184, 150);
+  border-radius: 5px;
+  position: sticky;
+  top: 20px;
+}
+
+.ofertasespeciales img{
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.lista{
+    list-style-type: none;
+    padding: 0;
+}
+
+.rrsss a{
+    color: black;
+    text-decoration: none;
+}
+
+
+@media (max-width: 768px) {
+    .inicio{
+        height: 25vh;
+        object-fit: contain;
+    }
+
+    .inicio-titulo h1{
+        font-size: 20px;
+    }
+    .inicio-titulo p{
+        font-size: 10px;
+    }
+    .inicio-titulo a{
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+    .carousel-item img {
+        height: 300px;
+        object-fit: contain;
+        background-color:  rgb(213, 173, 146);
+    }
+    .container-card{
+        flex-direction: column;
+        align-items: center;
+    }
+    .container-card img{
+        width: 100%;
+        max-width: 300px;
+    }
+}
